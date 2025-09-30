@@ -1,0 +1,61 @@
+<mvc:View controllerName="vor.zvor_workshop.controller.vorworkshop" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m" xmlns:l="sap.ui.layout"
+	xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core" xmlns:u="sap.ui.unified">
+	<Shell id="shell">
+		<App id="app">
+			<pages>
+				<Page id="page" title="{i18n>title}">
+					<content>
+						<VBox class="sapUiSmallMargin">
+							<f:SimpleForm id="mainForm1" editable="true" layout="ResponsiveGridLayout" title="Notification Details" labelSpanXL="4" labelSpanL="4"
+								labelSpanM="12" labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="0" emptySpanM="0" emptySpanS="0" columnsXL="2"
+								columnsL="2" columnsM="1" singleContainerFullSize="false">
+								<f:content>
+									<core:Title text=" "/>
+									<Label text="Notification ID"/>
+									<Text id="idVor" text="{/vor_id}" />
+									<Label text="Issue Type"/>
+									<Text id="idIssue" text="{/issueType}"/>
+									<Label text="Problem Type"/>
+									<Text id="idProblem" text="{/issueType}"/>
+									<Label text="Employee ID"/>
+									<Text id="ID" text="{/empId}" />
+									<Label text="Employee Name"/>
+									<Text id="idName" text="{/eName}"/>
+									<Label text="Truck ID"/>
+									<Text id="idTruckId" text="{/truckId}"/>
+									<Label text="Description"/>
+									<Text id="idDescription" text="{/truckDescr}"/>
+									<Label text="Owner"/>
+									<Text id="idOwner" text="{/category}"/>
+									<Label text="Assignment"/>
+									<Text id="idAssignment" text="{/assignment}"/>
+									<Label text="Plate Number"/>
+									<Text id="idPlateEn" text="{/plateNumber}"/>
+									<Label text="Plate Number Arabic"/>
+									<Text id="idPlateAr" text="{/plateNumberAr}"/>
+									<core:Title text=" "/>
+									<Label text="Driver Sales office"/>
+									<Text id="idSalesOffice" text="{/salesoffice}"/>
+									<Label text="Location"/>
+									<Text id="idLocation" text="{/location}"/>
+									<Label text="Company"/>
+									<Text id="idCompany" text="{/company}"/>
+									<Label text="Cost Center"/>
+									<Text id="idCostCenter" text="{/costcenter}"/>
+									<Label text="Cost Center Description"/>
+									<Text id="idCostCenterDescr" text="{/ccdescription}"/>
+									<Label text="Chasis Number"/>
+									<Text id="idChasis" text="{/chasis}"/>
+									<Label text="Latitude"/>
+									<Text id="idLat" text="{}"/>
+									<Label text="Longitude"/>
+									<Text id="idLong" text="{}"/>
+								</f:content>
+							</f:SimpleForm>
+							</VBox>
+					</content>
+				</Page>
+			</pages>
+		</App>
+	</Shell>
+</mvc:View>
